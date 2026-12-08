@@ -1,5 +1,6 @@
 # 🐦 Flappy Bird – Flutter
 
+<img width="420" height="906" alt="Screenshot From 2026-12-09 04-11-19" src="https://github.com/user-attachments/assets/da371530-9353-434a-a324-e0b094215da2" />
 
 A Flappy Bird-inspired 2D mobile game built with **Flutter and Dart**. The game recreates the classic bird-flying gameplay, where players navigate through obstacles, avoid collisions, and try to achieve the highest score.
 
