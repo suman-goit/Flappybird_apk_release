@@ -1,17 +1,34 @@
-# myfirstapp
+# 🐦 Flappy Bird – Flutter
 
-A new Flutter project.
 
-## Getting Started
+A Flappy Bird-inspired 2D mobile game built with **Flutter and Dart**. The game recreates the classic bird-flying gameplay, where players navigate through obstacles, avoid collisions, and try to achieve the highest score.
 
-This project is a starting point for a Flutter application.
+## 🎮 Gameplay
 
-A few resources to get you started if this is your first Flutter project:
+- Tap to make the bird fly upward.
+- Avoid obstacles and navigate through gaps.
+- Earn points by passing obstacles.
+- Try to beat your highest score.
+- Restart and play again after a collision.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## ✨ Features
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Smooth bird movement and physics.
+- Obstacle generation.
+- Collision detection.
+- Score tracking.
+- Game over functionality.
+- Restart gameplay.
+- Mobile-friendly interface.
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| Flutter | Mobile application framework |
+| Dart | Programming language |
+| Android Studio | Development environment |
+| Gradle | Android build system |
+---
+
+⭐ If you like this project, consider giving it a star!
